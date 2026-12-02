@@ -1,0 +1,5 @@
+outs:
+- md5: f18f16d01027bacf302af6138c814e9e
+  size: 85902
+  hash: md5
+  path: transactions.csv
